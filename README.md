@@ -98,7 +98,14 @@ and I’ve **won national-level hackathons** doing exactly that 📊🔥
 ![GitHub](https://img.shields.io/badge/GitHub-121011?logo=github&logoColor=white)
 
 ---
+## 📊 GitHub Stats
 
+
+
+![Streak](https://nirzak-streak-stats.vercel.app/?user=TanayKapoor21&theme=tokyonight)
+
+
+---
 
 ### ✍️ Daily Dev Motivation
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
