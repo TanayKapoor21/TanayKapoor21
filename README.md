@@ -1,113 +1,127 @@
-# 👋 Hi, I'm Tanay Kapoor  
-### 🚀 Data Analyst | Machine Learning & AI Enthusiast | Big Data Explorer
+<div align="center">
 
-💡 I turn **raw, messy data into meaningful insights** using analytics, machine learning, and scalable data systems.  
-📊 Experienced in **end-to-end data analytics**, **ML model development**, and **dashboard-driven decision making**.  
-🤖 Actively transitioning towards **AI / ML Engineering & Deep Learning**.
+# 🌌 Welcome to My Digital Universe 🌌
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=👋+Hi,+I'm+Tanay+Kapoor;🚀+Data+Analyst+|+ML+Enthusiast;📊+Transforming+Raw+Data+into+Insights;🤖+Transitioning+to+AI+Engineering" alt="Typing SVG" />
 
-## 🧠 What I Do
-🔹 Build **data-driven solutions** from problem statement to deployment  
-🔹 Design **interactive dashboards** & analytics apps  
-🔹 Develop **machine learning models** for real-world use cases  
-🔹 Work with **large-scale data & big data ecosystems**
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=TanayKapoor21&color=blue&style=flat-square" alt="Visitor Count" />
+</p>
 
 ---
 
-## 🔭 Currently Working On
-- 📈 End-to-end **Data Analytics & Data Science projects**
-- 🤖 **Machine Learning models** for real-world problem solving
-- 🖥️ Interactive dashboards using **Streamlit, Power BI & Tableau**
-- ⚙️ Scalable data pipelines with **Python, SQL, Spark & Hive**
+![Banner](github_readme_banner_1775900033571.png)
 
 ---
 
-## 👯 Open to Collaborate On
-- 📊 Data Analytics & Business Intelligence projects  
-- 🤖 Machine Learning / AI-based applications  
-- 🌱 **Sustainability, AgriTech & Smart Systems** initiatives  
-- 🚀 Hackathons, open-source tools & impactful tech ideas  
+### 🚀 Machine Learning & AI Enthusiast | Big Data Explorer
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/TanayKapoor21?style=for-the-badge&logo=github&color=2196F3" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/TanayKapoor21?style=for-the-badge&logo=github&color=FF9800" alt="Stars" />
+  <img src="https://img.shields.io/github/repo-size/TanayKapoor21/TanayKapoor21?style=for-the-badge&logo=github&color=4CAF50" alt="Repo Size" />
+</p>
+
+</div>
 
 ---
 
-## 🤝 Looking for Guidance In
-- ⚡ Advanced **ML model optimization & deployment**
-- 🧩 **Big Data engineering** (Spark tuning, scalable pipelines)
-- ☁️ Production-ready **cloud-based analytics systems**
+## 🛰️ Mission Log
+💡 **Objective:** Turning messy data into tactical intelligence using analytics, machine learning, and scalable architectures.  
+📊 **Expertise:** End-to-end data analytics, ML model orchestration, and dashboard-driven decision systems.  
+🤖 **Focus:** Currently deep-diving into AI/ML Engineering and Deep Learning.
 
 ---
 
-## 🌱 Currently Learning
-- 🧠 **Advanced Machine Learning & Generative AI**
-- ⚙️ Big Data Ecosystems (**Spark, Hive, Pig**)
-- ☁️ Cloud Platforms (**AWS & Azure for Data Engineering**)
-- 🏗️ Scalable analytics & AI system design
+## 🛠️ Technological Arsenal
+
+<details open>
+  <summary><b>🧠 Data Science & Machine Learning</b></summary>
+  <br/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
+</details>
+
+<details>
+  <summary><b>📊 Visualization & BI Command Center</b></summary>
+  <br/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FE4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black" />
+</details>
+
+<details>
+  <summary><b>⚙️ Data Engineering & Infrastructure</b></summary>
+  <br/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black" />
+  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+</details>
+
+<details>
+  <summary><b>☁️ Cloud & DevOps Vault</b></summary>
+  <br/>
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure-0072C6?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" />
+</details>
 
 ---
 
-## 💬 Ask Me About
-- 🐍 Python | 🗄️ SQL | 🤖 Machine Learning  
-- 📊 Data Cleaning, EDA & Feature Engineering  
-- 📈 Power BI, Tableau & Streamlit Dashboards  
-- 🏆 Hackathons, internships & analytics project building  
+## 📈 System Diagnostics (GitHub Stats)
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=TanayKapoor21&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TanayKapoor21&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <br/>
+  <img src="https://nirzak-streak-stats.vercel.app/?user=TanayKapoor21&theme=tokyonight&hide_border=true" width="100%" />
+</div>
 
 ---
 
-## ⚡ Fun Fact
-🏆 I love converting complex datasets into impactful insights —  
-and I’ve **won national-level hackathons** doing exactly that 📊🔥
+## 🏆 Combat Achievements
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=TanayKapoor21&theme=tokyonight&no-bg=true&margin-w=15" />
+</div>
 
 ---
 
-## 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/tanay-kapoor-21t)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tanaykapoor21@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-121011?logo=github&logoColor=white)](https://github.com/TanayKapoor21)
+## ⚡ Core Systems Activity
+
+![Snake Animation](https://github.com/TanayKapoor21/TanayKapoor21/blob/output/github-contribution-grid-snake.svg)
 
 ---
 
-## 💻 Tech Stack
-### 🧠 Data Science & ML
-![Python](https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=ffdd54)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+## 🌐 Signal Transmission (Connect)
 
-### 📊 Visualization & BI
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FE4B4B?logo=streamlit&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?logo=matplotlib&logoColor=black)
-
-### ⚙️ Data Engineering & Backend
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?logo=apachespark&logoColor=white)
-![Apache Hive](https://img.shields.io/badge/Hive-FDEE21?logo=apachehive&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?logo=fastapi)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-
-### ☁️ Cloud & Tools
-![AWS](https://img.shields.io/badge/AWS-FF9900?logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0072C6?logo=microsoftazure&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?logo=google-cloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?logo=github&logoColor=white)
-
----
-## 📊 GitHub Stats
-
-
-
-![Streak](https://nirzak-streak-stats.vercel.app/?user=TanayKapoor21&theme=tokyonight)
-
+<div align="center">
+  <a href="https://linkedin.com/in/tanay-kapoor-21t">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:tanaykapoor21@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/TanayKapoor21">
+    <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</div>
 
 ---
 
-### ✍️ Daily Dev Motivation
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</div>
 
-⭐ *Always open to learning, building, and collaborating on meaningful tech.*
+<p align="center">
+  <i>"Success is the sum of small efforts, repeated day in and day out."</i>
+</p>
