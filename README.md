@@ -14,7 +14,7 @@
 
 ### 🚀 Professional Summary
 
-Dedicated **Data Analyst** and **Machine Learning Enthusiast** with a focus on building data-driven solutions. I specialize in turning complex datasets into actionable insights using Python, SQL, and modern ML frameworks. Currently expanding my expertise into **AI / ML Engineering** and **Generative AI**.
+Dedicated **Data Analyst** and **Machine Learning Enthusiast** with a focus on building data-driven solutions. I specialize in turning complex datasets into actionable insights using Python, SQL, and modern ML frameworks. Currently deep-diving into **AI / ML Engineering** and **Generative AI**.
 
 ---
 
@@ -34,24 +34,21 @@ Dedicated **Data Analyst** and **Machine Learning Enthusiast** with a focus on b
 
 ---
 
-### 📊 GitHub Activity
+### 📂 Featured Projects
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TanayKapoor21&show_icons=true&theme=transparent&hide_border=true&title_color=2196F3&icon_color=FF9800&text_color=555" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TanayKapoor21&layout=compact&theme=transparent&hide_border=true&title_color=2196F3&text_color=555" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=TanayKapoor21&theme=transparent&hide_border=true&stroke=2196F3&ring=FF9800&fire=FF9800&currStreakLabel=2196F3" width="100%" />
-</div>
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **AgriSage** | A Sustainable Farming Portal & Agricultural OS featuring AI diagnostics, market intelligence, and Google Maps integration for waste collection. | `React` `Node.js` `MySQL` `Google Maps API` | [View Repo](https://github.com/TanayKapoor21/AgriSage) |
+| **FitBlast** | A fitness application with a high-tech "Neo-Black" UI, featuring a robust MySQL architecture and personalized workout tracking. | `JavaScript` `Express` `MySQL` `CSS` | [View Repo](https://github.com/TanayKapoor21/FitBlast) |
+| **FingerCanvas** | A real-time hand-tracking drawing application allowing users to draw on a digital canvas using hand gestures. | `Python` `OpenCV` `MediaPipe` | [View Repo](https://github.com/TanayKapoor21/FingerCanvas) |
 
 ---
 
-### 🏆 Achievements & Trophies
+### 🏆 Achievements
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=TanayKapoor21&theme=flat&no-bg=true&margin-w=15" />
-</div>
+*   **National-Level Hackathon Winner**: Recognized for converting complex datasets into impactful, data-driven insights.
+*   **AgriTech Innovator**: Developed scalable solutions for sustainable farming and resource management.
+*   **Open Source Contributor**: Actively building and sharing tools for the Data Science community.
 
 ---
 
@@ -66,5 +63,5 @@ Dedicated **Data Analyst** and **Machine Learning Enthusiast** with a focus on b
 ---
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=flat" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
 </div>
