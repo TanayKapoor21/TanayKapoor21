@@ -11,7 +11,6 @@
 [![Email](https://img.shields.io/badge/Email-tanaykapoor21@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanaykapoor21@gmail.com)
 [![HackerRank](https://img.shields.io/badge/HackerRank-TanayKapoor21-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/TanayKapoor21)
 
-![Profile Views](https://komarev.com/ghpvc/?username=TanayKapoor21&label=Profile+Views&color=6C63FF&style=flat)
 
 </div>
 
