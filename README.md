@@ -92,16 +92,6 @@ I'm a final-year **B.Tech CSE (Data Science)** student at **The NorthCap Univers
 
 AWS Certified Data Engineering · Microsoft AI-900 (Azure AI Fundamentals) · MongoDB Fundamentals · Oracle Java Fundamentals · Google Cloud (Earth Engine, Data) · IBM Data Analysis with Python · University of Michigan Applied Data Science with Python
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Tanay's GitHub stats](https://github-readme-stats.vercel.app/api?username=TanayKapoor21&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TanayKapoor21&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=TanayKapoor21&theme=tokyonight&hide_border=true)
 
 </div>
 
