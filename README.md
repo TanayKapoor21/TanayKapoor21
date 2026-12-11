@@ -1,70 +1,118 @@
 <div align="center">
 
-# 👋 Hi, I'm Tanay Kapoor
+# Hi, I'm Tanay Kapoor 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Data+Analyst+|+Machine+Learning+Enthusiast;Building+Scalable+Data+Systems;Turning+Raw+Data+into+Insights" alt="Typing SVG" />
+### Software Engineer · Backend & AI Engineer
 
-[![Followers](https://img.shields.io/github/followers/TanayKapoor21?style=flat-square&logo=github&color=2196F3)](https://github.com/TanayKapoor21)
-[![Stars](https://img.shields.io/github/stars/TanayKapoor21?style=flat-square&logo=github&color=FF9800)](https://github.com/TanayKapoor21)
-[![Portfolio](https://img.shields.io/badge/Portfolio-website-2196F3?style=flat-square&logo=google-chrome)](https://tanaykapoor21.github.io/)
-[![Views](https://komarev.com/ghpvc/?username=TanayKapoor21&color=blue&style=flat-square)](https://github.com/TanayKapoor21)
+*Building AI-powered backend systems, scalable APIs, and intelligent data platforms.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-tanaykapoor21.github.io-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://tanaykapoor21.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tanay--kapoor--21t-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tanay-kapoor-21t)
+[![Email](https://img.shields.io/badge/Email-tanaykapoor21@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanaykapoor21@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-TanayKapoor21-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/TanayKapoor21)
+[![HackerRank](https://img.shields.io/badge/HackerRank-TanayKapoor21-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/TanayKapoor21)
+
+![Profile Views](https://komarev.com/ghpvc/?username=TanayKapoor21&label=Profile+Views&color=6C63FF&style=flat)
 
 </div>
 
 ---
 
-### 🚀 Professional Summary
+## 🧑‍💻 About Me
 
-Dedicated **Data Analyst** and **Machine Learning Enthusiast** with a focus on building data-driven solutions. I specialize in turning complex datasets into actionable insights using Python, SQL, and modern ML frameworks. Currently deep-diving into **AI / ML Engineering** and **Generative AI**.
+I'm a final-year **B.Tech CSE (Data Science)** student at **The NorthCap University, Gurugram** (CGPA 8.5), focused on **software development, backend APIs, and data engineering**.
 
----
-
-### 🛠️ Tech Stack
-
-**Data Science & Machine Learning**
-- `Python` `Pandas` `NumPy` `Scikit-learn` `TensorFlow` `PyTorch` `Keras`
-
-**Visualization & Business Intelligence**
-- `Power BI` `Tableau` `Streamlit` `Matplotlib` `Seaborn`
-
-**Data Engineering & Backend**
-- `SQL` `Apache Spark` `Hive` `FastAPI` `Django`
-
-**Cloud & DevOps**
-- `AWS` `Azure` `GCP` `Git` `Docker`
+- ⚡ I design robust **REST APIs with FastAPI** and tune **PostgreSQL / MongoDB** for performance
+- ☁️ I deploy services on **AWS and Azure** and build **ETL / ingestion pipelines**
+- 🤖 I build **AI applications** and automation workflows that simplify complex operations
+- 🔭 Currently working as a **Software Developer at RZOLUT**
+- 🚀 **Open to full-time roles** in Software Engineering, Backend, AI/ML, and Data Engineering
 
 ---
 
-### 📂 Featured Projects
+## 🛠️ Tech Stack
 
-| Project | Description | Tech Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **Portfolio** | A high-tech, professional "Neo-Tech" portfolio site built with pure HTML/CSS and advanced JS animations. | `HTML` `CSS` `JavaScript` | [View Site](https://tanaykapoor21.github.io/) |
-| **AgriSage** | A Sustainable Farming Portal & Agricultural OS featuring AI diagnostics, market intelligence, and Google Maps integration for waste collection. | `React` `Node.js` `MySQL` `Google Maps API` | [View Repo](https://github.com/TanayKapoor21/AgriSage) |
-| **FitBlast** | A fitness application with a high-tech "Neo-Black" UI, featuring a robust MySQL architecture and personalized workout tracking. | `JavaScript` `Express` `MySQL` `CSS` | [View Repo](https://github.com/TanayKapoor21/FitBlast) |
-| **FingerCanvas** | A real-time hand-tracking drawing application allowing users to draw on a digital canvas using hand gestures. | `Python` `OpenCV` `MediaPipe` | [View Repo](https://github.com/TanayKapoor21/FingerCanvas) |
-
----
-
-### 🏆 Achievements
-
-*   **National-Level Hackathon Winner**: Recognized for converting complex datasets into impactful, data-driven insights.
-*   **AgriTech Innovator**: Developed scalable solutions for sustainable farming and resource management.
-*   **Open Source Contributor**: Actively building and sharing tools for the Data Science community.
+| Category | Technologies |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
+| **Backend & APIs** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![REST](https://img.shields.io/badge/REST_APIs-000000?style=flat) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) |
+| **AI & ML** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white) |
+| **Data Engineering** | ![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Hive](https://img.shields.io/badge/Hive-FDEE21?style=flat&logo=apachehive&logoColor=black) ![Scrapy](https://img.shields.io/badge/Scrapy-60A839?style=flat&logo=scrapy&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) |
+| **Cloud & Tools** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white) |
 
 ---
 
-### 🌐 Connect with Me
+## 💼 Experience
 
-<p align="center">
-<a href="https://linkedin.com/in/tanay-kapoor-21t"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://tanaykapoor21.github.io/"><img src="https://img.shields.io/badge/Portfolio-2196F3?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-<a href="mailto:tanaykapoor21@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/TanayKapoor21"><img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+| Role | Company | Duration |
+|---|---|---|
+| **Software Developer** | RZOLUT | May 2026 – Present |
+| **Software Engineer Intern** | Mantrika.ai | Feb 2026 – Apr 2026 |
+| **Data Science Intern** | RZOLUT | Jun 2024 – Nov 2025 |
+| **AI Intern** | Xarpie Labs | Jul 2025 – Oct 2025 |
+| **Data Science Intern** | Jyesta Corporate Entity | Jul 2025 – Sep 2025 |
+
+**Highlights**
+- Architected high-performance backend systems and modular microservices with **FastAPI** and **Python**
+- Optimized schemas and queries in **PostgreSQL** and **MongoDB**, improving data retrieval and response times
+- Built asynchronous background workers and distributed scraping pipelines (**Scrapy**) for automated data ingestion
+- Developed and deployed ML classification models and ETL pipelines on large unstructured datasets
 
 ---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [**LifePilot AI**](https://github.com/TanayKapoor21/LifePilot-AI) | Personal operating system with a predictive "life twin" simulation engine, AI feedback loops, and cognitive brain-training games | `React` `FastAPI` `PostgreSQL` `Zustand` `TailwindCSS` |
+| [**AgriSage**](https://github.com/TanayKapoor21/AGRISAGE) | Multilingual AI agriculture platform for crop recommendation, soil health monitoring, and yield prediction | `Python` `ML` `SQL` `React` |
+| [**EWWW – Waste Classifier**](https://github.com/TanayKapoor21/eco-way-to-waste-free-world) | AI waste classification and routing app with computer vision, a GPT-based assistant, recycling-center maps, and a carbon-footprint tracker | `Python` `Vision API` `MongoDB` `GPT-4` |
+| [**FitBlast**](https://github.com/TanayKapoor21/FITBLAST-FITLIFE-APP) | Full-stack fitness tracker with JWT authentication and a structured MySQL schema | `Java` `MySQL` `Node.js` `HTML/CSS` |
+| [**FingerCanvas**](https://github.com/TanayKapoor21/FingerCanvas) | Real-time hand-tracking drawing app using gestures | `Python` `OpenCV` `MediaPipe` |
+| [**AI Resume Checker Chatbot**](https://github.com/TanayKapoor21/AI-Resume-Checker-Chatbot) | LLM-powered chatbot that analyzes resumes and gives structured feedback | `Python` `LLM` |
+| **YouTube Global Data Analysis** | Big-data analysis with Pig and Hive; Spark MLlib models for revenue and growth prediction (~85% accuracy) | `Pig` `Hive` `Spark` `Cloudera` |
+
+---
+
+## 🏆 Achievements
+
+- 🥉 **3rd Prize**, Engage 5.0 Hackathon: AgriSage
+- 🥉 **3rd Place**, Hackverse 2025: EWWW
+- 🏅 **CII R4 Award**: smart agriculture technology
+- 🎯 **Top 5 Finalist**, Smart India Hackathon (internal round)
+- 🥇 **HackerRank Gold Badges**: Python and SQL
+
+---
+
+## 🎓 Education & Certifications
+
+**B.Tech CSE (Data Science)**, The NorthCap University, Gurugram · 2022 – 2026 · CGPA 8.5
+
+AWS Certified Data Engineering · Microsoft AI-900 (Azure AI Fundamentals) · MongoDB Fundamentals · Oracle Java Fundamentals · Google Cloud (Earth Engine, Data) · IBM Data Analysis with Python · University of Michigan Applied Data Science with Python
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+
+![Tanay's GitHub stats](https://github-readme-stats.vercel.app/api?username=TanayKapoor21&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TanayKapoor21&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=TanayKapoor21&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 📫 Let's Connect
+
+I'm open to **Software Engineering, Backend, AI Engineering, ML, and Data Engineering** roles. Reach out at **tanaykapoor21@gmail.com** or on [LinkedIn](https://linkedin.com/in/tanay-kapoor-21t).
+
+<div align="center">
+
+⭐ *If you like something here, drop a star!*
+
 </div>
