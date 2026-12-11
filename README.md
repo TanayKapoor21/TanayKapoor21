@@ -9,7 +9,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-tanaykapoor21.github.io-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://tanaykapoor21.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tanay--kapoor--21t-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tanay-kapoor-21t)
 [![Email](https://img.shields.io/badge/Email-tanaykapoor21@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanaykapoor21@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-TanayKapoor21-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/TanayKapoor21)
 [![HackerRank](https://img.shields.io/badge/HackerRank-TanayKapoor21-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/TanayKapoor21)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=TanayKapoor21&label=Profile+Views&color=6C63FF&style=flat)
